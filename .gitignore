@@ -1,0 +1,13 @@
+Debug/
+Release/
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ilk
+*.pdb
+*.obj
+*.exe
+*.tlog
+*.DS_Store
